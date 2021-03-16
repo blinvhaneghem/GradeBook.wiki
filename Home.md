@@ -1,1 +1,1 @@
-Welcome to the GradeBook wiki! Hoi Bing
+Welcome to the GradeBook wiki! 
